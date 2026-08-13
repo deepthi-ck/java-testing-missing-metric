@@ -23,7 +23,7 @@
     <jacoco.version>0.8.12</jacoco.version>
     <pitest.version>1.17.0</pitest.version>
     <dependency-check.version>10.0.4</dependency-check.version>
-    <spotbugs.plugin.version>4.8.6.6</spotbugs.plugin.version>
+    <spotbugs.plugin.version>4.10.3.0</spotbugs.plugin.version>
     <pmd.version>7.16.0</pmd.version>
     <checkstyle.version>10.23.1</checkstyle.version>
   </properties>
