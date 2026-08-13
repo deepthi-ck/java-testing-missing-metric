@@ -1,0 +1,797 @@
+{
+  "count": 99,
+  "metrics": [
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Static Analysis Metric",
+      "l5": "Execution Path Integrity",
+      "java": "CK",
+      "java2": "Pmd"
+    },
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Decision Coverage",
+      "l5": "Decision Outcome Verification",
+      "java": "CK",
+      "java2": "Pmd"
+    },
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Condition Coverage  ",
+      "l5": "Logical Sub-expression Validation",
+      "java": "CK",
+      "java2": "Pmd"
+    },
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Logic Coverage Metric",
+      "l5": "Total Logical Combinatorial Coverage",
+      "java": "CK",
+      "java2": "Pmd"
+    },
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Maintainability Analysis",
+      "l5": "Technical Debt Impact",
+      "java": "CK",
+      "java2": "Pmd"
+    },
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Test Prioritization",
+      "l5": "QA Resource Allocation",
+      "java": "CK",
+      "java2": "Pmd"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Maintainability Evaluation",
+      "l5": "Technical Debt Impact",
+      "java": "PMD",
+      "java2": "cognitive calc"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Testability Analysis",
+      "l5": "Unit Test Complexity",
+      "java": "PMD",
+      "java2": "cognitive calc"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Risk Detection",
+      "l5": "Defect Probability",
+      "java": "PMD",
+      "java2": "cognitive calc"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Refactoring Guidance",
+      "l5": "Modularization Opportunity",
+      "java": "PMD",
+      "java2": "cognitive calc"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Code Review Support",
+      "l5": "Reviewer Fatigue Factor",
+      "java": "PMD",
+      "java2": "cognitive calc"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Testing Effort Prioritization",
+      "l5": "QA Resource Allocation",
+      "java": "PMD",
+      "java2": "cognitive calc"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Code Understandability Analysis",
+      "l5": "Human Cognitive Load",
+      "java": "PMD",
+      "java2": "cognitive calc"
+    },
+    {
+      "l2": "Code Quality Auditing",
+      "l3": "Code Duplication",
+      "l4": "Refactoring Opportunity Detection",
+      "l5": "Abstraction Potential",
+      "java": "CPD",
+      "java2": "checkstyle duplicate"
+    },
+    {
+      "l2": "Code Quality Auditing",
+      "l3": "Code Duplication",
+      "l4": "Risk-Based Testing Prioritization",
+      "l5": "Regression Focus Mapping",
+      "java": "CPD",
+      "java2": "checkstyle duplicate"
+    },
+    {
+      "l2": "Code Quality Auditing",
+      "l3": "Code Duplication",
+      "l4": "Maintainability Testing",
+      "l5": "Synchronization Verification",
+      "java": "CPD",
+      "java2": "checkstyle duplicate"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Rule Detection Test",
+      "l5": "Violation Density per KLOC",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Unused Variable Detection",
+      "l5": "Resource Waste Identification",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Naming Convention Validation",
+      "l5": "Semantic Consistency Score",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Code Style Rule Validation",
+      "l5": "Syntactic Uniformity Score",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Complexity Rule Detection",
+      "l5": "Structural Threshold Monitoring",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Rule Severity Classification",
+      "l5": "Impact Prioritization",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Multiple Violations Detection",
+      "l5": "Aggregated Risk Assessment",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "False Positive Prevention",
+      "l5": "Accuracy Tuning",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Custom Rule Validation",
+      "l5": "Project-Specific Enforcement",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Configuration File Handling",
+      "l5": "Environment Standardization",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "CI/CD Integration Validation",
+      "l5": "Automated Gatekeeping",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Violation Reporting Validation",
+      "l5": "Quality Audit Trail",
+      "java": "Checkstyle",
+      "java2": "pmd"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Secure Coding Validation",
+      "l5": "Best Practice Compliance",
+      "java": "spotbugs",
+      "java2": "pmd sast"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Input Validation Testing",
+      "l5": "Entry Point Sanitization",
+      "java": "spotbugs",
+      "java2": "pmd sast"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Data Flow Security Analysis",
+      "l5": "Sensitive Information Tracking",
+      "java": "spotbugs",
+      "java2": "pmd sast"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Authentication & Authorization Weakness Detection",
+      "l5": "Access Control Verification",
+      "java": "spotbugs",
+      "java2": "pmd sast"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Dependency & Library Vulnerability Detection",
+      "l5": "Supply Chain Security",
+      "java": "spotbugs",
+      "java2": "pmd sast"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Compliance & Security Standard Validation",
+      "l5": "Regulatory Alignment",
+      "java": "spotbugs",
+      "java2": "pmd sast"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Security Vulnerability Detection",
+      "l5": "Exploit Surface Identification",
+      "java": "spotbugs",
+      "java2": "pmd sast"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Transitive Dependency Analysis",
+      "l5": "Hidden Relationship Mapping",
+      "java": "OWASP / Dependency- / Check / 10.0.4",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "License Compliance Testing",
+      "l5": "Legal Risk Validation",
+      "java": "OWASP / Dependency- / Check / 10.0.5",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Supply Chain Security Analysis",
+      "l5": "Trust Integrity Verification",
+      "java": "OWASP / Dependency- / Check / 10.0.6",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Dependency Health Monitoring",
+      "l5": "Community Vitality Tracking",
+      "java": "OWASP / Dependency- / Check / 10.0.7",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Risk Prioritization",
+      "l5": "Mitigation Effort Ranking",
+      "java": "OWASP / Dependency- / Check / 10.0.8",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Continuous Dependency Monitoring",
+      "l5": "Real-Time Alerting",
+      "java": "OWASP / Dependency- / Check / 10.0.9",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Vulnerability Dependency Detection",
+      "l5": "Known CVE Count",
+      "java": "OWASP / Dependency- / Check / 10.0.10",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Outdated Dependency Detection",
+      "l5": "Version Lag Assessment",
+      "java": "OWASP / Dependency- / Check / 10.0.11",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Statement Coverage",
+      "l4": "Unit Testing Support",
+      "l5": "Test Case Granularity",
+      "java": "Spotbugs",
+      "java2": "cobetura"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Statement Coverage",
+      "l4": "Dead Code Detection",
+      "l5": "Unreachable Logic Identification",
+      "java": "Spotbugs",
+      "java2": "cobetura"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Statement Coverage",
+      "l4": "Test Completeness Evaluation",
+      "l5": "Coverage Gap Analysis",
+      "java": "Spotbugs",
+      "java2": "cobetura"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Statement Coverage",
+      "l4": "Basic Logic Validation",
+      "l5": "Surface-Level Correctness",
+      "java": "Spotbugs",
+      "java2": "cobetura"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Statement Coverage",
+      "l4": "Code Execution Verification",
+      "l5": "Statement Coverage %",
+      "java": "Spotbugs",
+      "java2": "cobetura"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Conditional Logic Testing",
+      "l5": "Boolean Accuracy Check",
+      "java": "Spotbugs",
+      "java2": ""
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Control Flow Validation",
+      "l5": "Sequence Integrity Mapping",
+      "java": "Spotbugs",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Loop Condition Testing",
+      "l5": "Iteration Boundary Verification",
+      "java": "Spotbugs",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Edge Case Detection",
+      "l5": "Boundary Failure Identification",
+      "java": "Spotbugs",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Logic Error Detection",
+      "l5": "Branch Misdirection Discovery",
+      "java": "Spotbugs",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Test Case Completeness",
+      "l5": "Decision Coverage Gap Analysis",
+      "java": "Spotbugs",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Decision Outcome Verification",
+      "l5": "Branch Coverage %",
+      "java": "Spotbugs",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Complete Coverage Path Verification",
+      "l5": "Full Logic Validation",
+      "java": "Jacoco",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Path Execution Tracking",
+      "l5": "Path Execution Tracking",
+      "java": "Jacoco",
+      "java2": ""
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Partial Path Coverage Detection",
+      "l5": "Gap Identification",
+      "java": "Jacoco",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Nested Condition Path Testing",
+      "l5": "Deep Logic Probing",
+      "java": "Jacoco",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Loop Path Detection",
+      "l5": "Iterative Route Analysis",
+      "java": "Jacoco",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Unreachable Path Detection",
+      "l5": "Ghost Code Discovery",
+      "java": "Jacoco",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Exception Path Handling",
+      "l5": "Error Flow Verification",
+      "java": "Jacoco",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Multi-Function Path Tracking",
+      "l5": "Cross-Component Mapping",
+      "java": "Jacoco",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "CI/CD Integration Test",
+      "l5": "Automated Quality Enforcement",
+      "java": "Jacoco",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Path Detection Testing",
+      "l5": "Path Coverage %",
+      "java": "Jacoco",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Fault Detection Capability",
+      "l5": "Logic Error Sensitivity",
+      "java": "PIT",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Test Coverage Quality Validation",
+      "l5": "Test Rigor Assessment",
+      "java": "PIT",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Test Case Improvement Identification",
+      "l5": "Weak Spot Localization",
+      "java": "PIT",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Edge Case Detection",
+      "l5": "Boundary Mutant Analysis",
+      "java": "PIT",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Fault Detection Capability",
+      "l5": "Logic Error Sensitivity",
+      "java": "PIT",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Test Coverage Quality Validation",
+      "l5": "Test Rigor Assessment",
+      "java": "PIT",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Fault Detection Capability",
+      "l5": "Logic Error Sensitivity",
+      "java": "PIT",
+      "java2": "N/A"
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "Regression Testing Monitoring",
+      "l5": "Coverage Delta %",
+      "java": "JaCoCo XML + optional baseline XML; OR diff-coverage-maven-plugin / gw-kit delta-coverage (Gradle)",
+      "java2": ""
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "Test Suite Effectiveness Tracking",
+      "l5": "Discovery Power Assessment",
+      "java": "JaCoCo + Git + diff-coverage plugin (recommended); JaCoCo alone for whole-project LINE%",
+      "java2": ""
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "CI/CD Quality Gate Enforcement",
+      "l5": "Deployment Readiness Guard",
+      "java": "JaCoCo (jacoco:check thresholds) + CI comparing XML or Sonar new-code metrics",
+      "java2": ""
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "Change Impact Analysis",
+      "l5": "Ripple Effect Mapping",
+      "java": "JaCoCo package counters in jacoco.xml",
+      "java2": ""
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "New Code Testing Validation",
+      "l5": "Fresh Logic Proofing",
+      "java": "Git + JaCoCo line table + diff-coverage / Sonar",
+      "java2": ""
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "Quality Improvement Measurement",
+      "l5": "Structural Health Benchmarking",
+      "java": "JaCoCo jacoco.xml (root + package counters)",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Variable Definition Detection",
+      "l5": "All-Defs Coverage %",
+      "java": "Static DU (ASM-DefUse / Spoon / ba-dua) + JaCoCo execution witness \u2014 NOT JaCoCo alonePIT",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Definition-Use Mapping",
+      "l5": "Data Path Correlation",
+      "java": "Static DU graph + JaCoCo line/branch (mb,cb) + optional ba-dua",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Coverage Measurement",
+      "l5": "DU-Path Validation",
+      "java": "Static DU-path enumeration + JaCoCo",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Uncovered Definition Detection",
+      "l5": "Dead Data Identification",
+      "java": "Static DU + JaCoCo ghost lines (mi>0, ci=0)",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Edge Case Handling",
+      "l5": "Null and Boundary Flow Analysis",
+      "java": "JaCoCo branch probes + SpotBugs null patterns (NP_*) + optional Checker/NullAway",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Reporting Validation",
+      "l5": "Audit Trail Verification",
+      "java": "JaCoCo report metadata + CI git SHA + tool versions",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Computational Use Detection (C-Use)",
+      "l5": "Data Processing Validation",
+      "java": "JaCoCo jacoco.xml (execution) + static DU / ba-dua for true use sets",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Predicate Use Detection (P-Use)",
+      "l5": "Logic Influence Assessment",
+      "java": "JaCoCo BRANCH + line mb/cb",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Definition-Use Pair Identification",
+      "l5": "Path Correlation Mapping",
+      "java": "JaCoCo line + branch probes (CFG path proxy)",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "All-Uses Coverage Verification",
+      "l5": "Comprehensive Data Proofing",
+      "java": "JaCoCo LINE + BRANCH + INSTRUCTION rollups",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Partial Uses Coverage Detection",
+      "l5": "Data Flow Gap Analysis",
+      "java": "JaCoCo ghost lines + high-mi partial lines",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Multiple Definitions Handling",
+      "l5": "Ambiguity Resolution",
+      "java": "JaCoCo branch probes mb/cb",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Cross-Function Use Detection",
+      "l5": "Inter-procedural Tracking",
+      "java": "JaCoCo method/class LINE counters + call-stack tests (manual/IT)",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Unreachable Use Detection",
+      "l5": "Ghost Use Identification",
+      "java": "JaCoCo ghost lines (mi>0, ci=0) + static use map",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Coverage Reporting Validation",
+      "l5": "Data Integrity Audit",
+      "java": "JaCoCo sessioninfo + report metadata + CI SHA (external)",
+      "java2": ""
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Variable Use Detection",
+      "l5": "All-Uses Coverage %",
+      "java": "Static DU / ba-dua (|U|) + JaCoCo execution witness",
+      "java2": ""
+    },
+    {
+      "l2": "Development Process Analysis",
+      "l3": "Code Churn",
+      "l4": "Risk-Based Testing Prioritization",
+      "l5": "Code Churn Score",
+      "java": "Git (log, numstat) + documented composite proxy",
+      "java2": ""
+    },
+    {
+      "l2": "Development Process Analysis",
+      "l3": "Code Churn",
+      "l4": "Regression Testing Focus",
+      "l5": "Impact-Driven Verification",
+      "java": "Git + JaCoCo jacoco.xml (optional) + diff-coverage (recommended)",
+      "java2": ""
+    },
+    {
+      "l2": "Development Process Analysis",
+      "l3": "Code Churn",
+      "l4": "Defect Prediction",
+      "l5": "Fault Probability Modeling",
+      "java": "Git history density + optional defect linkage (external)",
+      "java2": ""
+    },
+    {
+      "l2": "Development Process Analysis",
+      "l3": "Code Churn",
+      "l4": "Test Case Maintenance Identification",
+      "l5": "Validation Suite Updates",
+      "java": "Git path analysis (test vs main)",
+      "java2": ""
+    },
+    {
+      "l2": "Development Process Analysis",
+      "l3": "Code Churn",
+      "l4": "Change Impact Analysis",
+      "l5": "Side Effect Mapping",
+      "java": "Git hotspots + architecture/import tools (manual)",
+      "java2": ""
+    }
+  ]
+}
