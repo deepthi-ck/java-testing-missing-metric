@@ -20,7 +20,7 @@
   <properties>
     <java.version>17</java.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <jacoco.version>0.8.12</jacoco.version>
+    <jacoco.version>0.8.15</jacoco.version>
     <pitest.version>1.17.0</pitest.version>
     <dependency-check.version>10.0.4</dependency-check.version>
     <spotbugs.plugin.version>4.8.6.6</spotbugs.plugin.version>
